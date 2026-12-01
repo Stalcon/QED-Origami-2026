@@ -1,0 +1,87 @@
+{
+  "branches": [
+    "pp",
+    "pm",
+    "mp",
+    "mm",
+    "alt_p",
+    "alt_m"
+  ],
+  "maximum_AB_deg": 113.59005556635078,
+  "distinct_inputs": 4,
+  "pair_reversals": 9,
+  "events": [
+    {
+      "s_interval": [
+        "416499/219677",
+        "41495/21886"
+      ],
+      "AB_deg": 51.87332569006878,
+      "reversing_pairs": [
+        [
+          "pp",
+          "alt_m"
+        ],
+        [
+          "pm",
+          "alt_m"
+        ],
+        [
+          "mp",
+          "alt_m"
+        ],
+        [
+          "mm",
+          "alt_m"
+        ]
+      ]
+    },
+    {
+      "s_interval": [
+        "59993/32984",
+        "68387/37599"
+      ],
+      "AB_deg": 64.86292992765536,
+      "reversing_pairs": [
+        [
+          "alt_p",
+          "alt_m"
+        ]
+      ]
+    },
+    {
+      "s_interval": [
+        "17568/14717",
+        "115637/96871"
+      ],
+      "AB_deg": 101.58892440621055,
+      "reversing_pairs": [
+        [
+          "alt_p",
+          "alt_m"
+        ]
+      ]
+    },
+    {
+      "s_interval": [
+        "17612/27907",
+        "23047/36519"
+      ],
+      "AB_deg": 110.80844998854357,
+      "reversing_pairs": [
+        [
+          "pp",
+          "alt_m"
+        ],
+        [
+          "pm",
+          "alt_m"
+        ],
+        [
+          "mp",
+          "alt_m"
+        ]
+      ]
+    }
+  ]
+}

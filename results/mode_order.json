@@ -1,0 +1,526 @@
+{
+  "symmetric": {
+    "modes": [
+      "++--",
+      "+-+-",
+      "+--+",
+      "-++-",
+      "-+-+",
+      "--++"
+    ],
+    "pair_comparisons": [
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "++--",
+          "+-+-"
+        ],
+        "reversals": 0,
+        "isolated_touches": 0,
+        "tied_intervals_x": [
+          [
+            "1/3",
+            "3"
+          ]
+        ]
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "++--",
+          "+--+"
+        ],
+        "reversals": 1,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "++--",
+          "-++-"
+        ],
+        "reversals": 1,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "++--",
+          "-+-+"
+        ],
+        "reversals": 0,
+        "isolated_touches": 0,
+        "tied_intervals_x": [
+          [
+            "1/3",
+            "3"
+          ]
+        ]
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "++--",
+          "--++"
+        ],
+        "reversals": 0,
+        "isolated_touches": 0,
+        "tied_intervals_x": [
+          [
+            "0",
+            "oo"
+          ]
+        ]
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "+-+-",
+          "+--+"
+        ],
+        "reversals": 0,
+        "isolated_touches": 0,
+        "tied_intervals_x": [
+          [
+            "1/27",
+            "1/3"
+          ]
+        ]
+      },
+      {
+        "branch_family": "separated gains",
+        "family_upper_bound": 1,
+        "modes": [
+          "+-+-",
+          "-++-"
+        ],
+        "reversals": 1,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      },
+      {
+        "branch_family": "separated gains",
+        "family_upper_bound": 1,
+        "modes": [
+          "+-+-",
+          "-+-+"
+        ],
+        "reversals": 0,
+        "isolated_touches": 0,
+        "tied_intervals_x": [
+          [
+            "1/3",
+            "3"
+          ]
+        ]
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "+-+-",
+          "--++"
+        ],
+        "reversals": 0,
+        "isolated_touches": 0,
+        "tied_intervals_x": [
+          [
+            "1/3",
+            "3"
+          ]
+        ]
+      },
+      {
+        "branch_family": "separated gains",
+        "family_upper_bound": 1,
+        "modes": [
+          "+--+",
+          "-++-"
+        ],
+        "reversals": 1,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      },
+      {
+        "branch_family": "separated gains",
+        "family_upper_bound": 1,
+        "modes": [
+          "+--+",
+          "-+-+"
+        ],
+        "reversals": 1,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "+--+",
+          "--++"
+        ],
+        "reversals": 1,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "-++-",
+          "-+-+"
+        ],
+        "reversals": 0,
+        "isolated_touches": 0,
+        "tied_intervals_x": [
+          [
+            "3",
+            "27"
+          ]
+        ]
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "-++-",
+          "--++"
+        ],
+        "reversals": 1,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "-+-+",
+          "--++"
+        ],
+        "reversals": 0,
+        "isolated_touches": 0,
+        "tied_intervals_x": [
+          [
+            "1/3",
+            "3"
+          ]
+        ]
+      }
+    ],
+    "pair_reversals": 7,
+    "distinct_inputs": 3,
+    "events": [
+      {
+        "x": "1/3",
+        "AB_deg": 59.99999999999999,
+        "pairs": [
+          [
+            "++--",
+            "+--+"
+          ],
+          [
+            "+--+",
+            "-+-+"
+          ],
+          [
+            "+--+",
+            "--++"
+          ]
+        ]
+      },
+      {
+        "x": "1",
+        "AB_deg": 90.0,
+        "pairs": [
+          [
+            "+--+",
+            "-++-"
+          ]
+        ]
+      },
+      {
+        "x": "3",
+        "AB_deg": 120.00000000000001,
+        "pairs": [
+          [
+            "++--",
+            "-++-"
+          ],
+          [
+            "+-+-",
+            "-++-"
+          ],
+          [
+            "-++-",
+            "--++"
+          ]
+        ]
+      }
+    ]
+  },
+  "paired": {
+    "modes": [
+      "+-+-",
+      "+--+",
+      "-++-",
+      "-+-+"
+    ],
+    "pair_comparisons": [
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "+-+-",
+          "+--+"
+        ],
+        "reversals": 0,
+        "isolated_touches": 0,
+        "tied_intervals_x": [
+          [
+            "1/12",
+            "3/4"
+          ]
+        ]
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "+-+-",
+          "-++-"
+        ],
+        "reversals": 1,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "+-+-",
+          "-+-+"
+        ],
+        "reversals": 1,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      },
+      {
+        "branch_family": "separated gains",
+        "family_upper_bound": 1,
+        "modes": [
+          "+--+",
+          "-++-"
+        ],
+        "reversals": 1,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "+--+",
+          "-+-+"
+        ],
+        "reversals": 1,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      },
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "-++-",
+          "-+-+"
+        ],
+        "reversals": 0,
+        "isolated_touches": 0,
+        "tied_intervals_x": [
+          [
+            "4/3",
+            "12"
+          ]
+        ]
+      }
+    ],
+    "pair_reversals": 4,
+    "distinct_inputs": 3,
+    "events": [
+      {
+        "x": "4/5",
+        "AB_deg": 83.62062979155719,
+        "pairs": [
+          [
+            "+--+",
+            "-+-+"
+          ]
+        ]
+      },
+      {
+        "x": "1",
+        "AB_deg": 90.0,
+        "pairs": [
+          [
+            "+-+-",
+            "-+-+"
+          ],
+          [
+            "+--+",
+            "-++-"
+          ]
+        ]
+      },
+      {
+        "x": "5/4",
+        "AB_deg": 96.37937020844282,
+        "pairs": [
+          [
+            "+-+-",
+            "-++-"
+          ]
+        ]
+      }
+    ]
+  },
+  "unbalanced": {
+    "modes": [],
+    "pair_comparisons": [],
+    "pair_reversals": 0,
+    "distinct_inputs": 0,
+    "events": []
+  },
+  "adjacent_plus": {
+    "modes": [
+      "++--",
+      "--++"
+    ],
+    "pair_comparisons": [
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "++--",
+          "--++"
+        ],
+        "reversals": 5,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      }
+    ],
+    "pair_reversals": 5,
+    "distinct_inputs": 5,
+    "events": [
+      {
+        "x": "CRootOf(89575109550*x**3 + 81441283527*x**2 + 26915841458*x - 8887690984, 0)",
+        "AB_deg": 47.45801711760792,
+        "pairs": [
+          [
+            "++--",
+            "--++"
+          ]
+        ]
+      },
+      {
+        "x": "27034624/111327075",
+        "AB_deg": 52.467012243902815,
+        "pairs": [
+          [
+            "++--",
+            "--++"
+          ]
+        ]
+      },
+      {
+        "x": "1",
+        "AB_deg": 90.0,
+        "pairs": [
+          [
+            "++--",
+            "--++"
+          ]
+        ]
+      },
+      {
+        "x": "CRootOf(92795003064*x**3 - 264716573062*x**2 - 700815011201*x - 336646259550, 2)",
+        "AB_deg": 130.22426099707596,
+        "pairs": [
+          [
+            "++--",
+            "--++"
+          ]
+        ]
+      },
+      {
+        "x": "CRootOf(3349008576*x**3 - 10027225616*x**2 - 22241168812*x - 23510720775, 0)",
+        "AB_deg": 130.55578480117168,
+        "pairs": [
+          [
+            "++--",
+            "--++"
+          ]
+        ]
+      }
+    ]
+  },
+  "opposite_plus": {
+    "modes": [
+      "+-+-",
+      "-+-+"
+    ],
+    "pair_comparisons": [
+      {
+        "branch_family": "moving extrema",
+        "family_upper_bound": 13,
+        "modes": [
+          "+-+-",
+          "-+-+"
+        ],
+        "reversals": 3,
+        "isolated_touches": 0,
+        "tied_intervals_x": []
+      }
+    ],
+    "pair_reversals": 3,
+    "distinct_inputs": 3,
+    "events": [
+      {
+        "x": "CRootOf(6953599050*x**3 + 5671346465*x**2 - 1022991776*x - 171889456, 2)",
+        "AB_deg": 52.02337922500183,
+        "pairs": [
+          [
+            "+-+-",
+            "-+-+"
+          ]
+        ]
+      },
+      {
+        "x": "1",
+        "AB_deg": 90.0,
+        "pairs": [
+          [
+            "+-+-",
+            "-+-+"
+          ]
+        ]
+      },
+      {
+        "x": "CRootOf(171889456*x**3 + 1022991776*x**2 - 5671346465*x - 6953599050, 2)",
+        "AB_deg": 127.97662077499817,
+        "pairs": [
+          [
+            "+-+-",
+            "-+-+"
+          ]
+        ]
+      }
+    ]
+  }
+}

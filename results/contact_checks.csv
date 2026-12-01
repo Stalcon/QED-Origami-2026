@@ -1,0 +1,7 @@
+pattern,mode,AB_deg,contact_pairs
+symmetric,+--+,10.0,[]
+symmetric,+--+,15.0,[]
+symmetric,+--+,20.0,[]
+paired_change,+--+,10.0,[]
+paired_change,+--+,15.0,[]
+paired_change,+--+,20.0,[]

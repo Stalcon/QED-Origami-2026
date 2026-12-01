@@ -1,0 +1,6 @@
+numpy
+matplotlib
+scipy
+sympy
+z3-solver
+mpmath
